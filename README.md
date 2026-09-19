@@ -34,4 +34,4 @@ The player has to guess a randomly generated number within a given range.
 ### 1. Clone the repository
 
 ```bash
-git clone 
+git clone https://github.com/aayushbhattari/number-guessing-game.git
